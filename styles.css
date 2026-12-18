@@ -1,0 +1,143 @@
+/* Liv & Tel — editorial keepsake brand
+   Palette: cream / dove gray / ink / gold */
+:root{
+  --cream:#faf7f2;
+  --paper:#ffffff;
+  --dove:#bec0c6;
+  --dove-soft:#e7e8ec;
+  --ink:#34323a;
+  --soft:#7a787e;
+  --gold:#967840;
+  --gold-soft:#b89a5e;
+  --maxw:1080px;
+  --serif:"Hoefler Text",Baskerville,"Baskerville Old Face",Georgia,"Times New Roman",serif;
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI","Helvetica Neue",Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:var(--sans);
+  color:var(--ink);
+  background:var(--cream);
+  line-height:1.65;
+  font-size:18px;
+  -webkit-font-smoothing:antialiased;
+}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px}
+a{color:var(--gold);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{font-family:var(--serif);font-weight:400;color:var(--ink);line-height:1.2;letter-spacing:.2px}
+h1{font-size:clamp(2.1rem,5vw,3.4rem);margin:.2em 0}
+h2{font-size:clamp(1.6rem,3.4vw,2.3rem);margin:1.6em 0 .5em}
+h3{font-size:1.25rem;margin:1.4em 0 .4em}
+p{margin:0 0 1.1em}
+.muted{color:var(--soft)}
+.center{text-align:center}
+
+/* top bar */
+header.nav{
+  position:sticky;top:0;z-index:50;
+  background:rgba(250,247,242,.92);
+  backdrop-filter:saturate(180%) blur(8px);
+  border-bottom:1px solid var(--dove-soft);
+}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:66px}
+.brandmark{display:flex;align-items:center;gap:12px}
+.brandmark img{width:34px;height:34px;border-radius:50%}
+.brandmark .name{font-family:var(--serif);font-size:1.25rem;letter-spacing:1px;color:var(--ink)}
+.navlinks{display:flex;gap:26px;align-items:center}
+.navlinks a{color:var(--ink);font-size:.92rem;letter-spacing:.3px}
+.navlinks a:hover{color:var(--gold);text-decoration:none}
+@media(max-width:640px){.navlinks{display:none}}
+
+/* hero */
+.hero{padding:76px 0 40px;text-align:center}
+.hero .eyebrow{font-family:var(--serif);font-style:italic;color:var(--gold);font-size:1.15rem;letter-spacing:.4px}
+.hero p.lede{max-width:620px;margin:1em auto 0;font-size:1.18rem;color:var(--soft)}
+.rule{width:60px;height:1px;background:var(--gold-soft);margin:26px auto;border:0}
+
+/* buttons */
+.btn{
+  display:inline-block;padding:13px 26px;border-radius:2px;
+  font-family:var(--sans);font-size:.95rem;letter-spacing:.4px;
+  background:var(--ink);color:#fff;border:1px solid var(--ink);
+}
+.btn:hover{background:#000;text-decoration:none}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:#fff}
+.btn.gold{background:var(--gold);border-color:var(--gold)}
+.btn.gold:hover{background:var(--gold-soft)}
+.btnrow{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:8px}
+
+/* sections */
+section{padding:46px 0}
+.band{background:var(--dove-soft)}
+.section-head{text-align:center;max-width:640px;margin:0 auto 10px}
+.section-head p{color:var(--soft)}
+
+/* book shelf */
+.shelf{
+  display:grid;grid-template-columns:repeat(5,1fr);gap:22px;margin-top:30px;
+}
+@media(max-width:860px){.shelf{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:520px){.shelf{grid-template-columns:repeat(2,1fr)}}
+.book{text-align:center}
+.book img{
+  width:100%;height:auto;border-radius:3px;
+  box-shadow:0 10px 26px rgba(52,50,58,.18);
+  transition:transform .25s ease, box-shadow .25s ease;
+  display:block;
+}
+.book a:hover img{transform:translateY(-5px);box-shadow:0 16px 34px rgba(52,50,58,.26)}
+.book .t{font-family:var(--serif);font-size:1.02rem;margin-top:14px;color:var(--ink)}
+.book .s{font-size:.82rem;color:var(--soft);margin-top:2px}
+
+/* concept columns */
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:34px;margin-top:28px}
+@media(max-width:760px){.cols{grid-template-columns:1fr;gap:24px}}
+.cols .col h3{font-family:var(--serif);color:var(--gold)}
+.cols .col p{color:var(--soft);font-size:.98rem}
+
+/* coloring row */
+.cbrow{display:flex;gap:16px;flex-wrap:wrap;justify-content:center;margin-top:10px}
+.chip{background:var(--paper);border:1px solid var(--dove);border-radius:40px;padding:10px 20px;font-size:.92rem;color:var(--ink)}
+
+/* gift callout */
+.callout{background:var(--ink);color:#fff;text-align:center;padding:60px 0}
+.callout h2{color:#fff}
+.callout p{color:#d9d8dc;max-width:600px;margin:0 auto 1.4em}
+
+/* blog list */
+.posts{display:grid;gap:4px;margin-top:20px}
+.postcard{
+  display:block;padding:26px 0;border-bottom:1px solid var(--dove-soft);
+}
+.postcard:hover{text-decoration:none}
+.postcard .k{font-size:.78rem;letter-spacing:1.5px;text-transform:uppercase;color:var(--gold)}
+.postcard h3{margin:.3em 0 .25em;color:var(--ink)}
+.postcard p{color:var(--soft);margin:0}
+
+/* article body */
+article.post{max-width:720px;margin:0 auto;padding:48px 0}
+article.post h1{margin-bottom:.1em}
+article.post .meta{color:var(--soft);font-size:.9rem;margin-bottom:1.6em}
+article.post h2{font-size:1.5rem}
+article.post ul{padding-left:1.2em}
+article.post li{margin:.3em 0}
+.bookbox{
+  background:var(--dove-soft);border-left:3px solid var(--gold);
+  padding:20px 24px;border-radius:3px;margin:28px 0;
+}
+.bookbox .t{font-family:var(--serif);font-size:1.15rem;color:var(--ink);margin-bottom:.2em}
+.faq{margin-top:40px}
+.faq h3{font-size:1.1rem;margin-bottom:.1em}
+.faq p{color:var(--soft);margin-bottom:1.1em}
+.backlink{display:inline-block;margin:10px 0 0;font-size:.9rem}
+
+/* footer */
+footer{background:var(--cream);border-top:1px solid var(--dove-soft);padding:46px 0;text-align:center}
+footer .name{font-family:var(--serif);font-size:1.3rem;letter-spacing:1px;color:var(--ink)}
+footer .links{margin:14px 0;display:flex;gap:20px;justify-content:center;flex-wrap:wrap}
+footer .links a{color:var(--soft);font-size:.9rem}
+footer small{color:var(--soft)}
